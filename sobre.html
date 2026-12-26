@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nós — Lucro de Bolso</title>
+  <meta name="description" content="Conheça o Lucro de Bolso: ferramentas gratuitas e atualizadas para vendedores de marketplaces e pequenos empreendedores no Brasil.">
+  <link rel="canonical" href="https://lucrodebolso.com.br/sobre.html">
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --border: #e2e8f0;
+  --primary: #059669;
+  --primary-dark: #047857;
+  --primary-light: #ecfdf5;
+  --navy: #0f172a;
+  --navy-soft: #1e293b;
+  --amber: #d97706;
+  --amber-bg: #fffbeb;
+  --amber-border: #fcd34d;
+  --red: #dc2626;
+  --red-bg: #fef2f2;
+  --red-border: #fecaca;
+  --blue: #2563eb;
+  --blue-bg: #eff6ff;
+  --radius: 14px;
+  --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--primary-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+header.topbar {
+  background: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+.brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #10b981, #047857);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1rem;
+  color: #fff;
+}
+.nav-links { display: flex; gap: 18px; font-size: 0.9rem; font-weight: 500; flex-wrap: wrap; }
+.nav-links a { color: #cbd5e1; }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.hero {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  color: #fff;
+  padding: 40px 0 56px;
+  text-align: center;
+}
+.hero-pill {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  margin: 0 auto 12px;
+  max-width: 780px;
+  font-size: clamp(1.65rem, 3.6vw, 2.55rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+.hero p {
+  margin: 0 auto;
+  max-width: 660px;
+  color: #cbd5e1;
+  font-size: 1.02rem;
+}
+.main-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-top: -32px;
+  padding: 20px;
+  position: relative;
+  z-index: 10;
+}
+@media (min-width: 768px) { .main-card { padding: 28px; } }
+.tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 22px;
+  overflow-x: auto;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+.tab-btn:hover { background: #e2e8f0; color: var(--text); }
+.tab-btn.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.grid-2 { display: grid; grid-template-columns: 1fr; gap: 22px; }
+@media (min-width: 860px) { .grid-2 { grid-template-columns: 1.08fr 0.92fr; } }
+.grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.form-section {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+.form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 520px) { .form-grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+.field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+.field small {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+.field input, .field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 0.96rem;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.field input:focus, .field select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+}
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+  padding: 6px 0;
+}
+.checkbox-row input { width: 17px; height: 17px; accent-color: var(--primary); cursor: pointer; }
+.mp-options { margin-top: 12px; padding-top: 12px; border-top: 1px dashed #cbd5e1; }
+.hidden { display: none !important; }
+.result-box {
+  background: #fff;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.result-hero {
+  background: var(--primary-light);
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.result-hero.loss { background: var(--red-bg); border-color: var(--red-border); }
+.result-hero.warn { background: var(--amber-bg); border-color: var(--amber-border); }
+.result-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; color: var(--text-muted); }
+.result-value { font-size: 2.05rem; font-weight: 900; color: var(--primary-dark); line-height: 1.15; margin: 4px 0; }
+.result-hero.loss .result-value { color: var(--red); }
+.result-hero.warn .result-value { color: var(--amber); }
+.result-sub { font-size: 0.9rem; font-weight: 600; color: var(--text); }
+.breakdown { list-style: none; padding: 0; margin: 0; }
+.breakdown li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.9rem;
+  gap: 8px;
+}
+.breakdown li.total {
+  border-top: 2px solid var(--border);
+  border-bottom: none;
+  font-weight: 800;
+  font-size: 0.98rem;
+  padding-top: 10px;
+  margin-top: 4px;
+}
+.neg { color: var(--red); font-weight: 600; }
+.pos { color: var(--primary-dark); font-weight: 700; }
+.alert-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  border: 1px solid var(--amber-border);
+  background: var(--amber-bg);
+  color: #78350f;
+}
+.alert-box.info { border-color: #bfdbfe; background: var(--blue-bg); color: #1e3a8a; }
+.alert-box.ok { border-color: #a7f3d0; background: var(--primary-light); color: #065f46; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.15s;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); text-decoration: none; }
+.btn-outline { background: #fff; color: var(--text); border: 1px solid #cbd5e1; }
+.btn-outline:hover { background: var(--surface-alt); text-decoration: none; }
+.btn-block { width: 100%; }
+.cmp-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  background: #fff;
+  position: relative;
+}
+.cmp-card.winner {
+  border: 2px solid var(--primary);
+  background: #f0fdf4;
+}
+.winner-badge {
+  position: absolute;
+  top: -11px;
+  right: 14px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+.cmp-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.cmp-profit { font-size: 1.6rem; font-weight: 900; margin: 6px 0; }
+.cta-banner {
+  margin: 34px 0;
+  background: linear-gradient(135deg, #0f172a 0%, #064e3b 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+@media (min-width: 820px) { .cta-banner { grid-template-columns: 1.45fr 0.8fr; padding: 34px; } }
+.cta-banner h2 { margin: 0 0 10px; font-size: clamp(1.3rem, 2.5vw, 1.75rem); line-height: 1.25; }
+.cta-banner p { margin: 0 0 12px; color: #d1fae5; font-size: 0.96rem; }
+.cta-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: 0.9rem; color: #f8fafc; }
+.cta-price-box {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 22px;
+  text-align: center;
+}
+.cta-price-old { text-decoration: line-through; color: #cbd5e1; font-size: 0.88rem; }
+.cta-price { font-size: 2.3rem; font-weight: 900; color: #6ee7b7; line-height: 1.1; margin: 4px 0; }
+.cta-note { font-size: 0.78rem; color: #cbd5e1; margin-top: 8px; }
+section.content-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+section.content-block h2 { margin-top: 0; font-size: 1.4rem; letter-spacing: -0.02em; }
+section.content-block h3 { margin-bottom: 6px; font-size: 1.08rem; }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 520px; }
+th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; }
+th { background: var(--navy); color: #fff; font-weight: 700; }
+tbody tr:nth-child(even) { background: var(--surface-alt); }
+.faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-item summary { font-weight: 700; cursor: pointer; font-size: 0.98rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.faq-item summary::after { content: "+"; font-size: 1.25rem; color: var(--primary); font-weight: 800; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { color: var(--text-muted); font-size: 0.92rem; margin: 8px 0 0; }
+footer.site-footer {
+  background: var(--navy);
+  color: #cbd5e1;
+  padding: 30px 0;
+  margin-top: 40px;
+  font-size: 0.86rem;
+}
+.footer-grid { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-links a { color: #cbd5e1; }
+.footer-links a:hover { color: #fff; }
+.page-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin: 28px auto;
+  max-width: 860px;
+  box-shadow: var(--shadow);
+}
+.page-card h1 { margin-top: 0; font-size: 1.8rem; }
+.page-card h2 { font-size: 1.2rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand"><span class="brand-badge">R$</span><span>Lucro de Bolso</span></a>
+      <nav class="nav-links">
+        <a href="/">Calculadoras</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-card">
+      <h1>Sobre o Lucro de Bolso</h1>
+    <p>O <strong>Lucro de Bolso</strong> nasceu com uma missão simples: ajudar vendedores brasileiros da Shopee, Mercado Livre, TikTok Shop e pequenos empreendedores a enxergarem o <strong>lucro líquido real</strong> em cada pedido — sem planilhas quebradas ou taxas desatualizadas.</p>
+    <h2>Nossa metodologia</h2>
+    <p>Monitoramos comunicados oficiais de marketplaces, tabelas de frete e atualizações tributárias (como o salário mínimo de 2027 e a transição da CBS/IBS) para manter nossas calculadoras gratuitas sempre transparentes.</p>
+    <h2>Como o projeto se mantém gratuito</h2>
+    <p>Todas as calculadoras do site são gratuitas e não exigem cadastro. Para manter o servidor, domínio e atualizações constantes, o site pode exibir recomendações de ferramentas complementares (como nossa planilha avançada) e anúncios publicitários de parceiros.</p>
+      <p style="margin-top:28px;"><a href="/" class="btn btn-outline">← Voltar para a Calculadora</a></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© 2026–2027 lucrodebolso.com.br • Lucro de Bolso</div>
+      <div class="footer-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

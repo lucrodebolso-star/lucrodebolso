@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucro de Bolso — Calculadora Shopee, Mercado Livre, TikTok Shop e MEI 2027</title>
+  <meta name="description" content="Calculadora gratuita e atualizada 2026/2027 de taxas, preço ideal e lucro líquido na Shopee (R$ 4,50), Mercado Livre e TikTok Shop. Compare marketplaces e simule PF vs MEI 2027.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://lucrodebolso.com.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucro de Bolso — Calculadora Shopee, Mercado Livre e TikTok Shop 2026/2027">
+  <meta property="og:description" content="Descubra seu lucro real em segundos, evite armadilhas de faixa de preço e simule PF/Nanoempreendedor vs MEI em 2027.">
+  <meta property="og:url" content="https://lucrodebolso.com.br/">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --border: #e2e8f0;
+  --primary: #059669;
+  --primary-dark: #047857;
+  --primary-light: #ecfdf5;
+  --navy: #0f172a;
+  --navy-soft: #1e293b;
+  --amber: #d97706;
+  --amber-bg: #fffbeb;
+  --amber-border: #fcd34d;
+  --red: #dc2626;
+  --red-bg: #fef2f2;
+  --red-border: #fecaca;
+  --blue: #2563eb;
+  --blue-bg: #eff6ff;
+  --radius: 14px;
+  --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--primary-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+header.topbar {
+  background: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+.brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #10b981, #047857);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1rem;
+  color: #fff;
+}
+.nav-links { display: flex; gap: 18px; font-size: 0.9rem; font-weight: 500; flex-wrap: wrap; }
+.nav-links a { color: #cbd5e1; }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.hero {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  color: #fff;
+  padding: 40px 0 56px;
+  text-align: center;
+}
+.hero-pill {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  margin: 0 auto 12px;
+  max-width: 780px;
+  font-size: clamp(1.65rem, 3.6vw, 2.55rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+.hero p {
+  margin: 0 auto;
+  max-width: 660px;
+  color: #cbd5e1;
+  font-size: 1.02rem;
+}
+.main-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-top: -32px;
+  padding: 20px;
+  position: relative;
+  z-index: 10;
+}
+@media (min-width: 768px) { .main-card { padding: 28px; } }
+.tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 22px;
+  overflow-x: auto;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+.tab-btn:hover { background: #e2e8f0; color: var(--text); }
+.tab-btn.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.grid-2 { display: grid; grid-template-columns: 1fr; gap: 22px; }
+@media (min-width: 860px) { .grid-2 { grid-template-columns: 1.08fr 0.92fr; } }
+.grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.form-section {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+.form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 520px) { .form-grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+.field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+.field small {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+.field input, .field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 0.96rem;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.field input:focus, .field select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+}
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+  padding: 6px 0;
+}
+.checkbox-row input { width: 17px; height: 17px; accent-color: var(--primary); cursor: pointer; }
+.mp-options { margin-top: 12px; padding-top: 12px; border-top: 1px dashed #cbd5e1; }
+.hidden { display: none !important; }
+.result-box {
+  background: #fff;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.result-hero {
+  background: var(--primary-light);
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.result-hero.loss { background: var(--red-bg); border-color: var(--red-border); }
+.result-hero.warn { background: var(--amber-bg); border-color: var(--amber-border); }
+.result-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; color: var(--text-muted); }
+.result-value { font-size: 2.05rem; font-weight: 900; color: var(--primary-dark); line-height: 1.15; margin: 4px 0; }
+.result-hero.loss .result-value { color: var(--red); }
+.result-hero.warn .result-value { color: var(--amber); }
+.result-sub { font-size: 0.9rem; font-weight: 600; color: var(--text); }
+.breakdown { list-style: none; padding: 0; margin: 0; }
+.breakdown li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.9rem;
+  gap: 8px;
+}
+.breakdown li.total {
+  border-top: 2px solid var(--border);
+  border-bottom: none;
+  font-weight: 800;
+  font-size: 0.98rem;
+  padding-top: 10px;
+  margin-top: 4px;
+}
+.neg { color: var(--red); font-weight: 600; }
+.pos { color: var(--primary-dark); font-weight: 700; }
+.alert-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  border: 1px solid var(--amber-border);
+  background: var(--amber-bg);
+  color: #78350f;
+}
+.alert-box.info { border-color: #bfdbfe; background: var(--blue-bg); color: #1e3a8a; }
+.alert-box.ok { border-color: #a7f3d0; background: var(--primary-light); color: #065f46; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.15s;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); text-decoration: none; }
+.btn-outline { background: #fff; color: var(--text); border: 1px solid #cbd5e1; }
+.btn-outline:hover { background: var(--surface-alt); text-decoration: none; }
+.btn-block { width: 100%; }
+.cmp-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  background: #fff;
+  position: relative;
+}
+.cmp-card.winner {
+  border: 2px solid var(--primary);
+  background: #f0fdf4;
+}
+.winner-badge {
+  position: absolute;
+  top: -11px;
+  right: 14px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+.cmp-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.cmp-profit { font-size: 1.6rem; font-weight: 900; margin: 6px 0; }
+.cta-banner {
+  margin: 34px 0;
+  background: linear-gradient(135deg, #0f172a 0%, #064e3b 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+@media (min-width: 820px) { .cta-banner { grid-template-columns: 1.45fr 0.8fr; padding: 34px; } }
+.cta-banner h2 { margin: 0 0 10px; font-size: clamp(1.3rem, 2.5vw, 1.75rem); line-height: 1.25; }
+.cta-banner p { margin: 0 0 12px; color: #d1fae5; font-size: 0.96rem; }
+.cta-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: 0.9rem; color: #f8fafc; }
+.cta-price-box {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 22px;
+  text-align: center;
+}
+.cta-price-old { text-decoration: line-through; color: #cbd5e1; font-size: 0.88rem; }
+.cta-price { font-size: 2.3rem; font-weight: 900; color: #6ee7b7; line-height: 1.1; margin: 4px 0; }
+.cta-note { font-size: 0.78rem; color: #cbd5e1; margin-top: 8px; }
+section.content-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+section.content-block h2 { margin-top: 0; font-size: 1.4rem; letter-spacing: -0.02em; }
+section.content-block h3 { margin-bottom: 6px; font-size: 1.08rem; }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 520px; }
+th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; }
+th { background: var(--navy); color: #fff; font-weight: 700; }
+tbody tr:nth-child(even) { background: var(--surface-alt); }
+.faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-item summary { font-weight: 700; cursor: pointer; font-size: 0.98rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.faq-item summary::after { content: "+"; font-size: 1.25rem; color: var(--primary); font-weight: 800; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { color: var(--text-muted); font-size: 0.92rem; margin: 8px 0 0; }
+footer.site-footer {
+  background: var(--navy);
+  color: #cbd5e1;
+  padding: 30px 0;
+  margin-top: 40px;
+  font-size: 0.86rem;
+}
+.footer-grid { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-links a { color: #cbd5e1; }
+.footer-links a:hover { color: #fff; }
+.page-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin: 28px auto;
+  max-width: 860px;
+  box-shadow: var(--shadow);
+}
+.page-card h1 { margin-top: 0; font-size: 1.8rem; }
+.page-card h2 { font-size: 1.2rem; margin-top: 24px; }
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Lucro de Bolso — Calculadora de Marketplaces 2026/2027",
+    "url": "https://lucrodebolso.com.br/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "description": "Calculadora gratuita para precificação e cálculo de lucro líquido na Shopee, Mercado Livre e TikTok Shop com regras vigentes em 2026 e simulador PF vs MEI 2027.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qual é a taxa da Shopee no final de 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Desde 1º de outubro de 2026, a Shopee cobra 20% + R$ 4,50 por item em produtos até R$ 79,99; 14% + R$ 16,00 de R$ 80 a R$ 99,99; 14% + R$ 20,00 de R$ 100 a R$ 199,99; e 14% + R$ 26,00 a partir de R$ 200,00. Vendedores CPF com mais de 450 pedidos em 90 dias pagam adicional de R$ 3,00 por item."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto custa vender no TikTok Shop Brasil?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pelas regras vigentes desde 15 de julho de 2026, o TikTok Shop cobra 10% + R$ 4,00 por item em produtos com preço final abaixo de R$ 50,00 e 6% + R$ 6,00 por item em produtos a partir de R$ 50,00. O Programa de Taxas de Envio (SFP) opcional custa 6% com teto de R$ 50 por item."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual o valor do DAS-MEI em 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Com o salário mínimo de R$ 1.743,00 em 2027, o INSS do MEI (5%) passa para R$ 87,15. O DAS total fica em R$ 88,15 (Comércio), R$ 92,15 (Serviços) e R$ 93,15 (Misto) antes da cobrança da parcela de R$ 1,00 de CBS/IBS da Reforma Tributária prevista para iniciar em março de 2027."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-badge">R$</span>
+        <span>Lucro de Bolso</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#calculadora">Calculadoras</a>
+        <a href="#tabelas">Tabelas 2026/27</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-pill">Atualizado para dez/2026 e transição 2027</span>
+      <h1>Descubra seu lucro líquido real antes de vender na Shopee, Mercado Livre ou TikTok Shop</h1>
+      <p>Ferramenta gratuita, rápida e sem cadastro. Evite a armadilha das faixas de preço, compare marketplaces lado a lado e simule PF vs. MEI em 2027.</p>
+    </div>
+  </section>
+
+  <main class="container" id="calculadora">
+    <div class="main-card">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="tab-calc" role="tab">Calculadora de Lucro</button>
+        <button class="tab-btn" data-tab="tab-cmp" role="tab">Comparar 3 Marketplaces</button>
+        <button class="tab-btn" data-tab="tab-rev" role="tab">Preço Ideal (Reverso)</button>
+        <button class="tab-btn" data-tab="tab-tax" role="tab">Simulador PF vs MEI 2027</button>
+      </div>
+
+      <!-- TAB 1: CALCULADORA DE LUCRO -->
+      <div class="tab-panel active" id="tab-calc">
+        <div class="grid-2">
+          <div class="form-section">
+            <div class="form-grid cols-2">
+              <div class="field" style="grid-column: 1 / -1;">
+                <label for="c-mp">Plataforma</label>
+                <select id="c-mp">
+                  <option value="shopee">Shopee Brasil (tabela out/2026)</option>
+                  <option value="ml">Mercado Livre (Clássico / Premium 2026)</option>
+                  <option value="tiktok">TikTok Shop Brasil (pós-jul/2026)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="c-price">Preço de venda ao cliente (R$)</label>
+                <input type="number" id="c-price" min="0" step="0.01" value="79.90">
+                <small>Valor final após cupom da loja</small>
+              </div>
+              <div class="field">
+                <label for="c-cost">Custo do produto (R$)</label>
+                <input type="number" id="c-cost" min="0" step="0.01" value="32.00">
+              </div>
+              <div class="field">
+                <label for="c-pack">Embalagem / Etiqueta (R$)</label>
+                <input type="number" id="c-pack" min="0" step="0.01" value="2.00">
+              </div>
+              <div class="field">
+                <label for="c-tax">Imposto sobre a venda (%)</label>
+                <input type="number" id="c-tax" min="0" max="50" step="0.1" value="4.0">
+                <small>0% para MEI/isento; 4%–6% Simples</small>
+              </div>
+              <div class="field">
+                <label for="c-ads">Verba de Ads / Tráfego (%)</label>
+                <input type="number" id="c-ads" min="0" max="60" step="0.5" value="0">
+              </div>
+              <div class="field">
+                <label for="c-other">Outros custos fixos (R$)</label>
+                <input type="number" id="c-other" min="0" step="0.01" value="0">
+              </div>
+            </div>
+
+            <!-- Shopee options -->
+            <div class="mp-options" id="opts-shopee">
+              <div class="checkbox-row">
+                <input type="checkbox" id="sh-cpf-extra">
+                <label for="sh-cpf-extra">Vendedor CPF (&gt; 450 pedidos em 90 dias): + R$ 3,00/item</label>
+              </div>
+              <div class="checkbox-row">
+                <input type="checkbox" id="sh-campaign">
+                <label for="sh-campaign">Participar de Campanha de Destaque (+2,5%)</label>
+              </div>
+              <small style="color:var(--text-muted);display:block;margin-top:4px;">Inclui nova taxa fixa de R$ 4,50 para itens até R$ 79,99 (out/2026) e subsídio de frete integrado.</small>
+            </div>
+
+            <!-- ML options -->
+            <div class="mp-options hidden" id="opts-ml">
+              <div class="form-grid cols-2">
+                <div class="field">
+                  <label for="ml-type">Tipo de anúncio</label>
+                  <select id="ml-type">
+                    <option value="classico">Clássico (10% a 14%)</option>
+                    <option value="premium">Premium (15% a 19%)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="ml-cat-rate">Comissão da categoria (%)</label>
+                  <input type="number" id="ml-cat-rate" min="5" max="25" step="0.5" value="12">
+                </div>
+                <div class="field" style="grid-column: 1 / -1;">
+                  <label for="ml-ship-mode">Modalidade de envio</label>
+                  <select id="ml-ship-mode">
+                    <option value="envios">Full / Coleta / Agência (até 0,3 kg — tabela mar/2026)</option>
+                    <option value="flex">Flex / Envio próprio (taxa fixa abaixo de R$ 79)</option>
+                    <option value="custom">Informar frete / tarifa manualmente</option>
+                  </select>
+                </div>
+                <div class="field hidden" id="ml-custom-ship-wrap" style="grid-column: 1 / -1;">
+                  <label for="ml-custom-ship">Custo de envio / tarifa unitária (R$)</label>
+                  <input type="number" id="ml-custom-ship" min="0" step="0.01" value="12.95">
+                </div>
+              </div>
+            </div>
+
+            <!-- TikTok options -->
+            <div class="mp-options hidden" id="opts-tiktok">
+              <div class="form-grid cols-2">
+                <div class="field">
+                  <label for="tt-aff">Comissão de afiliado/criador (%)</label>
+                  <input type="number" id="tt-aff" min="0" max="80" step="0.5" value="0">
+                  <small>Ex.: 10% a 15% quando vende por criador</small>
+                </div>
+                <div class="checkbox-row" style="align-self:end;">
+                  <input type="checkbox" id="tt-sfp" checked>
+                  <label for="tt-sfp">Programa de Frete SFP (+6%, teto R$ 50)</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="result-box" id="c-result">
+            <div class="result-hero" id="c-hero">
+              <div class="result-label">Lucro líquido por venda</div>
+              <div class="result-value" id="c-profit">R$ 0,00</div>
+              <div class="result-sub" id="c-margin">Margem líquida: 0,0% | Markup: 0,0%</div>
+            </div>
+            <ul class="breakdown" id="c-breakdown"></ul>
+            <div id="c-alert"></div>
+            <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-block" id="btn-copy">Copiar resumo desta simulação</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: COMPARADOR LADO A LADO -->
+      <div class="tab-panel" id="tab-cmp">
+        <div class="form-section" style="margin-bottom:18px;">
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="m-price">Preço de venda testado (R$)</label>
+              <input type="number" id="m-price" min="0" step="0.01" value="85.00">
+            </div>
+            <div class="field">
+              <label for="m-cost">Custo do produto + embalagem (R$)</label>
+              <input type="number" id="m-cost" min="0" step="0.01" value="36.00">
+            </div>
+            <div class="field">
+              <label for="m-tax">Imposto sobre a venda (%)</label>
+              <input type="number" id="m-tax" min="0" max="50" step="0.1" value="4.0">
+            </div>
+            <div class="field">
+              <label for="m-ml-rate">Comissão ML Clássico (%)</label>
+              <input type="number" id="m-ml-rate" min="5" max="25" step="0.5" value="12">
+            </div>
+          </div>
+          <small style="color:var(--text-muted);display:block;margin-top:8px;">Compara venda padrão sem Ads/afiliado: Shopee (CNPJ, fora de campanha), Mercado Livre Clássico (envio até 0,3 kg) e TikTok Shop (com SFP 6%).</small>
+        </div>
+        <div class="grid-3" id="m-cards"></div>
+      </div>
+
+      <!-- TAB 3: PREÇO IDEAL (REVERSO) -->
+      <div class="tab-panel" id="tab-rev">
+        <div class="grid-2">
+          <div class="form-section">
+            <div class="form-grid cols-2">
+              <div class="field" style="grid-column: 1 / -1;">
+                <label for="r-mp">Marketplace</label>
+                <select id="r-mp">
+                  <option value="shopee">Shopee Brasil (tabela out/2026)</option>
+                  <option value="ml">Mercado Livre Clássico (12% + envio até 0,3 kg)</option>
+                  <option value="tiktok">TikTok Shop Brasil (com SFP 6%)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="r-cost">Custo do produto (R$)</label>
+                <input type="number" id="r-cost" min="0" step="0.01" value="30.00">
+              </div>
+              <div class="field">
+                <label for="r-pack">Embalagem / Etiqueta (R$)</label>
+                <input type="number" id="r-pack" min="0" step="0.01" value="2.00">
+              </div>
+              <div class="field">
+                <label for="r-tax">Imposto (%)</label>
+                <input type="number" id="r-tax" min="0" max="50" step="0.1" value="4.0">
+              </div>
+              <div class="field">
+                <label for="r-margin">Margem líquida desejada (%)</label>
+                <input type="number" id="r-margin" min="0" max="60" step="0.5" value="18">
+              </div>
+              <div class="field" style="grid-column: 1 / -1;">
+                <label for="r-ads">Reserva para Ads / Afiliado (%)</label>
+                <input type="number" id="r-ads" min="0" max="50" step="0.5" value="0">
+              </div>
+            </div>
+          </div>
+          <div class="result-box" id="r-result"></div>
+        </div>
+      </div>
+
+      <!-- TAB 4: SIMULADOR PF vs MEI 2027 -->
+      <div class="tab-panel" id="tab-tax">
+        <div class="grid-2">
+          <div class="form-section">
+            <div class="form-grid cols-2">
+              <div class="field" style="grid-column: 1 / -1;">
+                <label for="t-rev">Faturamento bruto mensal estimado (R$)</label>
+                <input type="number" id="t-rev" min="0" step="100" value="3000">
+              </div>
+              <div class="field">
+                <label for="t-act">Atividade principal</label>
+                <select id="t-act">
+                  <option value="comercio">Comércio / E-commerce (ICMS)</option>
+                  <option value="servicos">Prestação de Serviços (ISS)</option>
+                  <option value="misto">Comércio + Serviços</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t-orders">Pedidos estimados/mês (Shopee CPF)</label>
+                <input type="number" id="t-orders" min="0" step="10" value="60">
+                <small>Acima de 450 pedidos em 90 dias (~150/mês) há +R$ 3/item na Shopee CPF</small>
+              </div>
+              <div class="field" style="grid-column: 1 / -1;">
+                <label for="t-simples">Alíquota estimada Simples Nacional (se ME/EPP) (%)</label>
+                <input type="number" id="t-simples" min="4" max="20" step="0.5" value="4.0">
+                <small>Referência Anexo I comércio inicial: 4%</small>
+              </div>
+            </div>
+          </div>
+          <div class="result-box" id="t-result"></div>
+        </div>
+        <div class="alert-box info" style="margin-top:16px;">
+          <strong>Aviso legal importante:</strong> Esta simulação tem caráter exclusivamente educativo com base nos parâmetros publicados até dezembro de 2026 (salário mínimo 2027 de R$ 1.743,00; INSS-MEI de R$ 87,15; início da cobrança de CBS/IBS previsto para 1º de março de 2027; limite anual MEI de R$ 81 mil e teto de nanoempreendedor em transição de R$ 55 mil/ano). Consulte sempre um contador antes de definir seu enquadramento fiscal.
+        </div>
+      </div>
+    </div>
+
+    <!-- Espaço reservado para Google AdSense futuro (não exibir blocos vazios) -->
+
+    <!-- CTA Banner: Micro-infoproduto Eduzz -->
+    <aside class="cta-banner" aria-label="Oferta da planilha profissional">
+      <div>
+        <h2>Quer controlar até 50 produtos ao mesmo tempo e parar de perder margem?</h2>
+        <p>Conheça o <strong>Kit Lucro de Bolso Pro 2027</strong>: a planilha Excel completa com dashboard automático + o Guia Anti-Prejuízo para vendedores.</p>
+        <ul class="cta-list">
+          <li>✓ Cadastro de até 50 SKUs com semáforo automático de margem</li>
+          <li>✓ Comparador Shopee + Mercado Livre + TikTok Shop + kits</li>
+          <li>✓ Aba de comparação PF vs MEI 2027 e tabelas editáveis</li>
+          <li>✓ Bônus: Guia Rápido Anti-Prejuízo 2027 (armadilhas de faixa e cupons)</li>
+        </ul>
+      </div>
+      <div class="cta-price-box">
+        <div class="cta-price-old">De R$ 67,00 por apenas</div>
+        <div class="cta-price">R$ 27,00</div>
+        <div style="font-size:0.84rem;margin-bottom:14px;color:#ecfdf5;">Pagamento único • Acesso imediato</div>
+        <!-- TROQUE O HREF PELO SEU LINK OFICIAL DE CHECKOUT DA EDUZZ -->
+        <a href="https://chk.eduzz.com/SEU_LINK_AQUI" class="btn btn-primary btn-block" id="eduzz-cta" target="_blank" rel="noopener">Quero a Planilha Pro 2027</a>
+        <div class="cta-note">Compra segura via Eduzz • Garantia de 7 dias</div>
+      </div>
+    </aside>
+
+    <!-- Conteúdo educativo SEO (essencial para ranqueamento e AdSense) -->
+    <section class="content-block" id="tabelas">
+      <h2>Tabelas de Taxas Atualizadas — Final de 2026 e Transição 2027</h2>
+      <p>As regras de comissão e envio mudaram diversas vezes ao longo de 2026. Usar planilhas antigas é a principal causa de prejuízo invisível em marketplaces. Abaixo estão os parâmetros usados pela calculadora:</p>
+
+      <h3>1. Shopee Brasil (tabela vigente desde 1º/10/2026)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Faixa de preço do item</th><th>Comissão (%)</th><th>Taxa fixa/item</th><th>Observações</th></tr></thead>
+          <tbody>
+            <tr><td>Até R$ 79,99</td><td>20%</td><td>R$ 4,50</td><td>Abaixo de R$ 9 (CNPJ), taxa fixa = metade do preço</td></tr>
+            <tr><td>R$ 80,00 a R$ 99,99</td><td>14%</td><td>R$ 16,00</td><td>Subsídio Pix de 5% bancado pela Shopee</td></tr>
+            <tr><td>R$ 100,00 a R$ 199,99</td><td>14%</td><td>R$ 20,00</td><td>Subsídio Pix de 5% bancado pela Shopee</td></tr>
+            <tr><td>A partir de R$ 200,00</td><td>14%</td><td>R$ 26,00</td><td>Sem teto de R$ 100 (Pix 5% até R$ 499; 8% acima)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.88rem;color:var(--text-muted);"><strong>Atenção à armadilha de preço:</strong> Ao passar de <strong>R$ 79,99</strong> para <strong>R$ 80,00</strong>, a taxa fixa salta de R$ 4,50 para R$ 16,00. Para receber o mesmo valor líquido de um item de R$ 79,99, você precisa precificá-lo em pelo menos <strong>R$ 87,78</strong>.</p>
+
+      <h3>2. TikTok Shop Brasil (vigente desde 15/07/2026)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Preço após desconto da loja</th><th>Comissão (%)</th><th>Taxa fixa/item</th><th>Programa SFP (opcional)</th></tr></thead>
+          <tbody>
+            <tr><td>Abaixo de R$ 50,00</td><td>10%</td><td>R$ 4,00</td><td>+6% (teto R$ 50/item)</td></tr>
+            <tr><td>R$ 50,00 ou mais</td><td>6%</td><td>R$ 6,00</td><td>+6% (teto R$ 50/item)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. Mercado Livre (Envios até 0,3 kg — referência 2026)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Faixa de preço</th><th>Clássico / Premium</th><th>Custo dos Envios (até 0,3 kg)</th><th>Flex / Envio Próprio</th></tr></thead>
+          <tbody>
+            <tr><td>Até R$ 18,99</td><td>10%–14% / 15%–19%</td><td>R$ 5,65</td><td>R$ 6,25</td></tr>
+            <tr><td>R$ 19,00 a R$ 48,99</td><td>10%–14% / 15%–19%</td><td>R$ 6,85</td><td>R$ 6,65</td></tr>
+            <tr><td>R$ 49,00 a R$ 78,99</td><td>10%–14% / 15%–19%</td><td>R$ 8,15</td><td>R$ 7,75</td></tr>
+            <tr><td>R$ 79,00 a R$ 99,99</td><td>10%–14% / 15%–19%</td><td>R$ 12,95</td><td>Sem taxa fixa</td></tr>
+            <tr><td>R$ 100,00 a R$ 149,99</td><td>10%–14% / 15%–19%</td><td>R$ 14,95 a R$ 16,95</td><td>Sem taxa fixa</td></tr>
+            <tr><td>R$ 150,00 ou mais</td><td>10%–14% / 15%–19%</td><td>R$ 19,05 a R$ 21,65</td><td>Sem taxa fixa</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-block" id="faq">
+      <h2>Perguntas Frequentes</h2>
+      <details class="faq-item">
+        <summary>Por que um produto vendido a R$ 80,00 na Shopee rende menos do que a R$ 79,90?</summary>
+        <p>Porque a mudança de faixa eleva a tarifa fixa de R$ 4,50 para R$ 16,00 por unidade. Mesmo com a comissão caindo de 20% para 14%, o salto fixo de R$ 11,50 supera a economia percentual entre R$ 80,00 e R$ 87,77.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Aplicar cupom da loja no TikTok Shop altera a faixa de comissão?</summary>
+        <p>Sim. A faixa é calculada sobre o preço final após o desconto dado pelo próprio vendedor. Um produto de R$ 54,90 com cupom de R$ 6,00 da loja cai para R$ 48,90 e migra da taxa de 6% + R$ 6,00 para 10% + R$ 4,00.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Quando devo sair do CPF e abrir um CNPJ MEI em 2027?</summary>
+        <p>Com o salário mínimo de R$ 1.743,00 em 2027, o DAS-MEI fica entre R$ 88,15 e R$ 93,15 (ou R$ 89,15 a R$ 94,15 considerando o acréscimo de R$ 1,00 de CBS/IBS previsto na reforma). Na Shopee, se você ultrapassar 450 pedidos em 90 dias, o adicional de R$ 3,00 por pedido como CPF (mais de R$ 450/mês) já torna o MEI muito mais econômico. Em volumes menores ou com faturamento anual até R$ 81 mil, faça sempre a conta considerando o custo fixo mensal do boleto e suas outras fontes de renda tributável.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Como funciona a cobrança de taxas para afiliados do Mercado Livre em 2027?</summary>
+        <p>Para vendedores, as tarifas de anúncio seguem conforme a categoria e o peso. Já para criadores e afiliados, o Mercado Livre comunicou revisão de comissões máximas em janeiro de 2027 — por isso, diversificar entre produto próprio, precificação correta e múltiplos canais é essencial.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Lucro de Bolso</strong> — Ferramentas gratuitas para vendedores online.<br>
+        <span>© 2026–2027 lucrodebolso.com.br • Resultados são estimativas educativas. Confirme sempre as taxas no painel da sua plataforma.</span>
+      </div>
+      <div class="footer-links">
+        <a href="sobre.html">Sobre</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos de Uso</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = (v) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const pct = (v) => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%';
+    const num = (id) => Math.max(0, parseFloat(document.getElementById(id)?.value) || 0);
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Fee engines
+    function calcShopee(price, opts = {}) {
+      if (price <= 0) return { comm: 0, fixed: 0, extra: 0, label: '—', warn: '' };
+      let commRate = 0.20, fixed = 4.50, label = 'Até R$ 79,99 (20% + R$ 4,50)';
+      if (price < 9) { fixed = price * 0.5; label = 'Abaixo de R$ 9 (20% + metade do preço)'; }
+      else if (price >= 80 && price < 100) { commRate = 0.14; fixed = 16.00; label = 'R$ 80–99,99 (14% + R$ 16,00)'; }
+      else if (price >= 100 && price < 200) { commRate = 0.14; fixed = 20.00; label = 'R$ 100–199,99 (14% + R$ 20,00)'; }
+      else if (price >= 200) { commRate = 0.14; fixed = 26.00; label = 'R$ 200+ (14% + R$ 26,00)'; }
+      if (opts.campaign) commRate += 0.025;
+      const comm = price * commRate;
+      const extra = opts.cpfExtra ? 3.00 : 0;
+      let warn = '';
+      if (price >= 80 && price < 87.78) {
+        warn = '⚠️ <strong>Armadilha de faixa Shopee!</strong> Vendendo a ' + fmt(price) + ' você recebe MENOS líquido do que vendendo a R$ 79,99 (taxa fixa saltou de R$ 4,50 para R$ 16,00). Ajuste para R$ 79,90 ou acima de R$ 87,78.';
+      } else if (price >= 100 && price < 104.66) {
+        warn = '⚠️ <strong>Atenção de faixa Shopee:</strong> Acima de R$ 100 a taxa fixa sobe de R$ 16 para R$ 20. Avalie ficar em R$ 99,90 ou subir acima de R$ 104,70.';
+      } else if (price >= 200 && price < 206.98) {
+        warn = '⚠️ <strong>Atenção de faixa Shopee:</strong> Acima de R$ 200 a taxa fixa sobe de R$ 20 para R$ 26. Avalie R$ 199,90 ou acima de R$ 207,00.';
+      }
+      return { comm, fixed, extra, total: comm + fixed + extra, label, warn };
+    }
+
+    function calcML(price, opts = {}) {
+      if (price <= 0) return { comm: 0, fixed: 0, extra: 0, label: '—', warn: '' };
+      const rate = (opts.rate ?? 12) / 100;
+      const comm = price * rate;
+      let ship = 0;
+      if (opts.mode === 'custom') ship = opts.customShip ?? 0;
+      else if (opts.mode === 'flex') {
+        if (price < 19) ship = 6.25;
+        else if (price < 49) ship = 6.65;
+        else if (price < 79) ship = 7.75;
+        else ship = 0;
+      } else {
+        if (price < 19) ship = 5.65;
+        else if (price < 49) ship = 6.85;
+        else if (price < 79) ship = 8.15;
+        else if (price < 100) ship = 12.95;
+        else if (price < 120) ship = 14.95;
+        else if (price < 150) ship = 16.95;
+        else if (price < 200) ship = 19.05;
+        else ship = 21.65;
+      }
+      let warn = '';
+      if (opts.mode !== 'custom' && opts.mode !== 'flex' && price >= 79 && price <= 84.50) {
+        warn = '⚠️ <strong>Salto de envio ML!</strong> Ao cruzar R$ 79,00, o envio sobe de R$ 8,15 para R$ 12,95 (+R$ 4,80). Confira se R$ 78,90 não deixa mais lucro.';
+      }
+      return { comm, fixed: ship, extra: 0, total: comm + ship, label: (opts.type === 'premium' ? 'Premium ' : 'Clássico ') + pct(rate * 100) + ' + Envio', warn };
+    }
+
+    function calcTikTok(price, opts = {}) {
+      if (price <= 0) return { comm: 0, fixed: 0, extra: 0, label: '—', warn: '' };
+      const below50 = price < 50;
+      const commRate = below50 ? 0.10 : 0.06;
+      const fixed = below50 ? 4.00 : 6.00;
+      const comm = price * commRate;
+      const sfp = opts.sfp ? Math.min(price * 0.06, 50) : 0;
+      const aff = price * ((opts.aff ?? 0) / 100);
+      let warn = '';
+      if (price >= 44 && price < 50) {
+        warn = '⚠️ <strong>Faixa TikTok Shop!</strong> Abaixo de R$ 50 você paga 10% + R$ 4,00. Acima de R$ 50 cai para 6% + R$ 6,00 — monte kits ou ajuste o preço para diluir a taxa (e cuide para cupons da loja não baixarem de R$ 50).';
+      }
+      return { comm, fixed, extra: sfp + aff, sfp, aff, total: comm + fixed + sfp + aff, label: below50 ? '< R$ 50 (10% + R$ 4)' : '>= R$ 50 (6% + R$ 6)', warn };
+    }
+
+    function toggleMpOpts() {
+      const mp = document.getElementById('c-mp').value;
+      document.getElementById('opts-shopee').classList.toggle('hidden', mp !== 'shopee');
+      document.getElementById('opts-ml').classList.toggle('hidden', mp !== 'ml');
+      document.getElementById('opts-tiktok').classList.toggle('hidden', mp !== 'tiktok');
+    }
+
+    document.getElementById('ml-type').addEventListener('change', (e) => {
+      const rateEl = document.getElementById('ml-cat-rate');
+      if (e.target.value === 'premium' && parseFloat(rateEl.value) < 15) rateEl.value = 17;
+      if (e.target.value === 'classico' && parseFloat(rateEl.value) >= 15) rateEl.value = 12;
+      updateMain();
+    });
+
+    document.getElementById('ml-ship-mode').addEventListener('change', (e) => {
+      document.getElementById('ml-custom-ship-wrap').classList.toggle('hidden', e.target.value !== 'custom');
+      updateMain();
+    });
+
+    let lastSummary = '';
+
+    function updateMain() {
+      const mp = document.getElementById('c-mp').value;
+      const price = num('c-price'), cost = num('c-cost'), pack = num('c-pack');
+      const taxPct = num('c-tax'), adsPct = num('c-ads'), other = num('c-other');
+      let fee;
+      if (mp === 'shopee') fee = calcShopee(price, { cpfExtra: document.getElementById('sh-cpf-extra').checked, campaign: document.getElementById('sh-campaign').checked });
+      else if (mp === 'ml') fee = calcML(price, { type: document.getElementById('ml-type').value, rate: num('ml-cat-rate'), mode: document.getElementById('ml-ship-mode').value, customShip: num('ml-custom-ship') });
+      else fee = calcTikTok(price, { sfp: document.getElementById('tt-sfp').checked, aff: num('tt-aff') });
+
+      const taxVal = price * (taxPct / 100);
+      const adsVal = price * (adsPct / 100);
+      const payout = price - fee.total;
+      const profit = payout - cost - pack - other - taxVal - adsVal;
+      const margin = price > 0 ? (profit / price) * 100 : 0;
+      const markup = cost > 0 ? (profit / cost) * 100 : 0;
+      const roasMin = profit > 0 ? (price / (profit + adsVal)) : 0;
+
+      const hero = document.getElementById('c-hero');
+      hero.className = 'result-hero' + (profit < 0 ? ' loss' : (margin < 10 ? ' warn' : ''));
+      document.getElementById('c-profit').textContent = fmt(profit);
+      document.getElementById('c-margin').textContent = `Margem líquida: ${pct(margin)} • ROI s/ custo: ${pct(markup)}`;
+
+      const lines = [
+        `<li><span>Preço de venda</span><strong>${fmt(price)}</strong></li>`,
+        `<li><span>Comissão (${fee.label})</span><span class="neg">− ${fmt(fee.comm)}</span></li>`,
+        `<li><span>${mp === 'ml' ? 'Envio / tarifa unitária' : 'Taxa fixa por item'}</span><span class="neg">− ${fmt(fee.fixed)}</span></li>`,
+      ];
+      if (mp === 'shopee' && fee.extra > 0) lines.push(`<li><span>Adicional CPF (&gt;450 ped./90d)</span><span class="neg">− ${fmt(fee.extra)}</span></li>`);
+      if (mp === 'tiktok' && fee.sfp > 0) lines.push(`<li><span>Programa Frete SFP (6%)</span><span class="neg">− ${fmt(fee.sfp)}</span></li>`);
+      if (mp === 'tiktok' && fee.aff > 0) lines.push(`<li><span>Comissão afiliado/criador</span><span class="neg">− ${fmt(fee.aff)}</span></li>`);
+      lines.push(`<li><span><strong>Cai na conta da plataforma</strong></span><strong>${fmt(payout)}</strong></li>`);
+      lines.push(`<li><span>Custo do produto + embalagem</span><span class="neg">− ${fmt(cost + pack)}</span></li>`);
+      if (other > 0) lines.push(`<li><span>Outros custos fixos</span><span class="neg">− ${fmt(other)}</span></li>`);
+      lines.push(`<li><span>Imposto (${pct(taxPct)})</span><span class="neg">− ${fmt(taxVal)}</span></li>`);
+      if (adsVal > 0) lines.push(`<li><span>Ads / Tráfego (${pct(adsPct)})</span><span class="neg">− ${fmt(adsVal)}</span></li>`);
+      lines.push(`<li class="total"><span>Lucro líquido final</span><span class="${profit >= 0 ? 'pos' : 'neg'}">${fmt(profit)} (${pct(margin)})</span></li>`);
+      if (roasMin > 0) lines.push(`<li><span>ROAS mínimo p/ empatar em Ads</span><strong>${roasMin.toFixed(2).replace('.', ',')}x</strong></li>`);
+      document.getElementById('c-breakdown').innerHTML = lines.join('');
+
+      const alertEl = document.getElementById('c-alert');
+      if (fee.warn) alertEl.innerHTML = `<div class="alert-box">${fee.warn}</div>`;
+      else if (profit < 0) alertEl.innerHTML = `<div class="alert-box" style="background:var(--red-bg);border-color:var(--red-border);color:#991b1b;">🛑 <strong>Prejuízo!</strong> Esse preço não cobre custos e taxas. Use a aba "Preço Ideal (Reverso)" para recalcular.</div>`;
+      else if (margin < 10) alertEl.innerHTML = `<div class="alert-box">⚠️ Margem abaixo de 10%: pouco espaço para devoluções, descontos ou anúncios pagos. Considere montar um kit.</div>`;
+      else alertEl.innerHTML = `<div class="alert-box ok">✅ Margem saudável! Você tem espaço para cobrir eventuais promoções ou testes de anúncios.</div>`;
+
+      lastSummary = `Resumo Lucro de Bolso (${mp.toUpperCase()})\nVenda: ${fmt(price)} | Taxas: ${fmt(fee.total)} | Cai na conta: ${fmt(payout)}\nLucro líquido: ${fmt(profit)} (${pct(margin)})`;
+    }
+
+    document.getElementById('btn-copy').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(lastSummary);
+        const btn = document.getElementById('btn-copy');
+        btn.textContent = '✓ Resumo copiado!';
+        setTimeout(() => btn.textContent = 'Copiar resumo desta simulação', 2000);
+      } catch {}
+    });
+
+    function updateCompare() {
+      const price = num('m-price'), cost = num('m-cost'), taxPct = num('m-tax'), mlRate = num('m-ml-rate');
+      const items = [
+        { name: 'Shopee (CNPJ)', fee: calcShopee(price) },
+        { name: 'Mercado Livre (Clássico)', fee: calcML(price, { type: 'classico', rate: mlRate, mode: 'envios' }) },
+        { name: 'TikTok Shop (c/ SFP 6%)', fee: calcTikTok(price, { sfp: true, aff: 0 }) },
+      ].map(i => {
+        const profit = price - i.fee.total - cost - (price * taxPct / 100);
+        return { ...i, profit, margin: price > 0 ? (profit / price) * 100 : 0, feePct: price > 0 ? (i.fee.total / price) * 100 : 0 };
+      });
+      const best = Math.max(...items.map(i => i.profit));
+      document.getElementById('m-cards').innerHTML = items.map(i => `
+        <div class="cmp-card ${i.profit === best ? 'winner' : ''}">
+          ${i.profit === best ? '<span class="winner-badge">Maior lucro</span>' : ''}
+          <h3>${i.name}</h3>
+          <div class="cmp-profit ${i.profit >= 0 ? 'pos' : 'neg'}">${fmt(i.profit)}</div>
+          <div style="font-size:0.86rem;color:var(--text-muted);margin-bottom:10px;">Margem líquida: <strong>${pct(i.margin)}</strong></div>
+          <ul class="breakdown" style="font-size:0.84rem;">
+            <li><span>Taxas totais</span><span class="neg">− ${fmt(i.fee.total)} (${pct(i.feePct)})</span></li>
+            <li><span>Cai na conta</span><strong>${fmt(price - i.fee.total)}</strong></li>
+            <li><span>Faixa</span><span>${i.fee.label}</span></li>
+          </ul>
+          ${i.fee.warn ? `<div class="alert-box" style="font-size:0.78rem;padding:8px;">${i.fee.warn}</div>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function solvePrice(mp, cost, pack, taxPct, targetMarginPct, adsPct) {
+      const base = cost + pack;
+      const d = 1 - (taxPct + adsPct + targetMarginPct) / 100;
+      if (d <= 0.05) return null;
+      // Search over realistic price bands using exact fee calculation
+      let best = null;
+      for (let p = Math.ceil(base * 10) / 10; p <= 2000; p += 0.1) {
+        const price = Math.round(p * 100) / 100;
+        let fee;
+        if (mp === 'shopee') fee = calcShopee(price);
+        else if (mp === 'ml') fee = calcML(price, { type: 'classico', rate: 12, mode: 'envios' });
+        else fee = calcTikTok(price, { sfp: true, aff: 0 });
+        const profit = price - fee.total - base - price * ((taxPct + adsPct) / 100);
+        const margin = (profit / price) * 100;
+        if (margin >= targetMarginPct) {
+          best = { price, fee, profit, margin };
+          break;
+        }
+      }
+      return best;
+    }
+
+    function updateReverse() {
+      const mp = document.getElementById('r-mp').value;
+      const cost = num('r-cost'), pack = num('r-pack'), tax = num('r-tax'), margin = num('r-margin'), ads = num('r-ads');
+      const res = solvePrice(mp, cost, pack, tax, margin, ads);
+      const box = document.getElementById('r-result');
+      if (!res) {
+        box.innerHTML = '<div class="alert-box" style="background:var(--red-bg);border-color:var(--red-border);color:#991b1b;">Não é possível atingir essa margem com os percentuais informados. Reduza margem desejada, imposto ou reserva de Ads.</div>';
+        return;
+      }
+      const be = solvePrice(mp, cost, pack, tax, 0, ads);
+      box.innerHTML = `
+        <div class="result-hero">
+          <div class="result-label">Preço ideal sugerido</div>
+          <div class="result-value">${fmt(res.price)}</div>
+          <div class="result-sub">Gera lucro de ${fmt(res.profit)} (${pct(res.margin)})</div>
+        </div>
+        <ul class="breakdown">
+          <li><span>Faixa aplicada</span><strong>${res.fee.label}</strong></li>
+          <li><span>Taxas da plataforma</span><span class="neg">− ${fmt(res.fee.total)}</span></li>
+          <li><span>Custo + embalagem</span><span class="neg">− ${fmt(cost + pack)}</span></li>
+          <li><span>Imposto + Ads (${pct(tax + ads)})</span><span class="neg">− ${fmt(res.price * (tax + ads) / 100)}</span></li>
+          <li><span>Preço mínimo (empate 0%)</span><strong>${be ? fmt(be.price) : '—'}</strong></li>
+        </ul>
+        ${res.fee.warn ? `<div class="alert-box">${res.fee.warn}</div>` : '<div class="alert-box ok">✅ Preço fora das zonas de armadilha de faixa conhecidas.</div>'}
+      `;
+    }
+
+    function updateTaxSim() {
+      const rev = num('t-rev'), act = document.getElementById('t-act').value, orders = num('t-orders'), simplesRate = num('t-simples');
+      const annual = rev * 12;
+      const dasBase = act === 'comercio' ? 88.15 : (act === 'servicos' ? 92.15 : 93.15);
+      const dasReforma = dasBase + 1.00; // +R$1 CBS/IBS previsto na transição
+      const cpfExtraMonth = orders > 150 ? orders * 3.00 : 0;
+      const simplesMonth = rev * (simplesRate / 100);
+      const box = document.getElementById('t-result');
+      let rec = '';
+      if (annual > 81000) rec = '⚠️ Faturamento anual projetado acima de <strong>R$ 81.000</strong>: ultrapassa o teto vigente do MEI (exigindo migração para ME/Simples Nacional ou acompanhamento do novo teto aprovado).';
+      else if (cpfExtraMonth > dasReforma) rec = `✅ <strong>MEI mais vantajoso:</strong> passando de 450 pedidos em 90 dias (~150/mês), a taxa extra de CPF na Shopee (${fmt(cpfExtraMonth)}/mês) já supera o DAS-MEI inteiro.`;
+      else if (annual <= 55000 && orders <= 150) rec = '💡 <strong>Avaliar início como PF (Nanoempreendedor):</strong> dentro de R$ 55 mil/ano e abaixo de 150 pedidos/mês na Shopee, você economiza o boleto fixo mensal do MEI enquanto valida vendas (considere outras rendas no IRPF).';
+      else rec = '📊 <strong>Fase de transição:</strong> se busca emissão de NF e escalar sem risco de taxa extra, o MEI oferece previsibilidade fixa mensal.';
+
+      box.innerHTML = `
+        <div class="result-hero">
+          <div class="result-label">Faturamento anual projetado</div>
+          <div class="result-value">${fmt(annual)}</div>
+          <div class="result-sub">${annual <= 81000 ? 'Dentro do teto vigente MEI (R$ 81k/ano)' : 'Acima do teto vigente MEI (R$ 81k/ano)'}</div>
+        </div>
+        <ul class="breakdown">
+          <li><span>PF — Custo fixo DAS/mês</span><strong>R$ 0,00</strong></li>
+          <li><span>PF — Extra Shopee (&gt;450 ped./90d)</span><span class="${cpfExtraMonth > 0 ? 'neg' : ''}">${fmt(cpfExtraMonth)}/mês</span></li>
+          <li><span>MEI 2027 (antes CBS/IBS)</span><strong>${fmt(dasBase)}/mês</strong></li>
+          <li><span>MEI 2027 (c/ +R$ 1 CBS/IBS)</span><strong>${fmt(dasReforma)}/mês</strong></li>
+          <li><span>Simples (${pct(simplesRate)} estimado)</span><strong>${fmt(simplesMonth)}/mês</strong></li>
+          <li><span>Custo anual MEI (12x)</span><strong>${fmt(dasReforma * 12)}/ano</strong></li>
+        </ul>
+        <div class="alert-box info">${rec}</div>
+      `;
+    }
+
+    // Bind listeners
+    document.getElementById('c-mp').addEventListener('change', () => { toggleMpOpts(); updateMain(); });
+    document.querySelectorAll('#tab-calc input, #tab-calc select').forEach(el => el.addEventListener('input', updateMain));
+    document.querySelectorAll('#tab-cmp input').forEach(el => el.addEventListener('input', updateCompare));
+    document.querySelectorAll('#tab-rev input, #tab-rev select').forEach(el => el.addEventListener('input', updateReverse));
+    document.querySelectorAll('#tab-tax input, #tab-tax select').forEach(el => el.addEventListener('input', updateTaxSim));
+
+    // Init
+    toggleMpOpts();
+    updateMain();
+    updateCompare();
+    updateReverse();
+    updateTaxSim();
+  </script>
+</body>
+</html>
