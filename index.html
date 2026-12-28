@@ -375,6 +375,97 @@ footer.site-footer {
 }
 .page-card h1 { margin-top: 0; font-size: 1.8rem; }
 .page-card h2 { font-size: 1.2rem; margin-top: 24px; }
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #94a3b8;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.breadcrumb a { color: #cbd5e1; }
+.breadcrumb a:hover { color: #fff; }
+.mp-nav-strip {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 22px 0 8px;
+}
+@media (min-width: 720px) { .mp-nav-strip { grid-template-columns: repeat(3, 1fr); } }
+.mp-link-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  color: var(--text);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.mp-link-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.10);
+  text-decoration: none;
+}
+.mp-link-card strong { font-size: 0.96rem; color: var(--navy); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mp-link-card span.desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.4; }
+.mp-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  white-space: nowrap;
+}
+.mp-tag.orange { background: #fff7ed; color: #c2410c; }
+.mp-tag.yellow { background: #fefce8; color: #a16207; }
+.mp-tag.dark { background: #e2e8f0; color: #0f172a; }
+.preset-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.preset-btn {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: var(--text-muted);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.12s;
+}
+.preset-btn:hover { border-color: var(--primary); color: var(--primary-dark); background: var(--primary-light); }
+.kpi-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 12px 0;
+}
+@media (min-width: 520px) { .kpi-mini-grid.cols-3 { grid-template-columns: repeat(3, 1fr); } }
+.kpi-mini {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: center;
+}
+.kpi-mini-label { font-size: 0.72rem; text-transform: uppercase; font-weight: 700; color: var(--text-muted); letter-spacing: 0.03em; }
+.kpi-mini-value { font-size: 1.05rem; font-weight: 800; color: var(--navy); margin-top: 2px; }
+.cross-note {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.cross-note a { font-weight: 700; }
 </style>
   <script type="application/ld+json">
   {
@@ -429,9 +520,10 @@ footer.site-footer {
         <span>Lucro de Bolso</span>
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#calculadora">Calculadoras</a>
+        <a href="calculadora-shopee.html">Shopee</a>
+        <a href="calculadora-mercado-livre.html">Mercado Livre</a>
+        <a href="calculadora-tiktok-shop.html">TikTok Shop</a>
         <a href="#tabelas">Tabelas 2026/27</a>
-        <a href="#faq">Dúvidas</a>
         <a href="sobre.html">Sobre</a>
         <a href="contato.html">Contato</a>
       </nav>
@@ -507,6 +599,7 @@ footer.site-footer {
                 <label for="sh-campaign">Participar de Campanha de Destaque (+2,5%)</label>
               </div>
               <small style="color:var(--text-muted);display:block;margin-top:4px;">Inclui nova taxa fixa de R$ 4,50 para itens até R$ 79,99 (out/2026) e subsídio de frete integrado.</small>
+              <div class="cross-note">Simular cupom da loja, kits 2x/3x e ROAS? <a href="calculadora-shopee.html">Abrir Calculadora Shopee completa →</a></div>
             </div>
 
             <!-- ML options -->
@@ -536,6 +629,7 @@ footer.site-footer {
                   <input type="number" id="ml-custom-ship" min="0" step="0.01" value="12.95">
                 </div>
               </div>
+              <div class="cross-note">Simular por peso (até 5 kg), peso cubado e Clássico vs Premium? <a href="calculadora-mercado-livre.html">Abrir Calculadora Mercado Livre →</a></div>
             </div>
 
             <!-- TikTok options -->
@@ -551,6 +645,7 @@ footer.site-footer {
                   <label for="tt-sfp">Programa de Frete SFP (+6%, teto R$ 50)</label>
                 </div>
               </div>
+              <div class="cross-note">Simular desconto da loja, isenção 60 dias e kits? <a href="calculadora-tiktok-shop.html">Abrir Calculadora TikTok Shop →</a></div>
             </div>
           </div>
 
@@ -673,6 +768,22 @@ footer.site-footer {
 
     <!-- Espaço reservado para Google AdSense futuro (não exibir blocos vazios) -->
 
+    <!-- Atalhos para calculadoras dedicadas por marketplace (SEO interno) -->
+    <section class="mp-nav-strip" aria-label="Calculadoras dedicadas por marketplace">
+      <a href="calculadora-shopee.html" class="mp-link-card">
+        <strong><span>Calculadora Shopee Completa</span><span class="mp-tag orange">Out/2026</span></strong>
+        <span class="desc">Taxa fixa R$ 4,50, cupom da loja, kits 2x/3x, subsídio Pix e alerta de faixa R$ 80+.</span>
+      </a>
+      <a href="calculadora-mercado-livre.html" class="mp-link-card">
+        <strong><span>Calculadora Mercado Livre Completa</span><span class="mp-tag yellow">Até 5 kg</span></strong>
+        <span class="desc">Clássico vs Premium lado a lado, frete por peso (Full/Coleta) e peso cubado.</span>
+      </a>
+      <a href="calculadora-tiktok-shop.html" class="mp-link-card">
+        <strong><span>Calculadora TikTok Shop Completa</span><span class="mp-tag dark">Jul/2026</span></strong>
+        <span class="desc">Desconto da loja, SFP 6% (teto R$ 50), afiliado e simulador pós-isenção 60 dias.</span>
+      </a>
+    </section>
+
     <!-- CTA Banner: Micro-infoproduto Eduzz -->
     <aside class="cta-banner" aria-label="Oferta da planilha profissional">
       <div>
@@ -689,7 +800,7 @@ footer.site-footer {
         <div class="cta-price-old">De R$ 67,00 por apenas</div>
         <div class="cta-price">R$ 27,00</div>
         <div style="font-size:0.84rem;margin-bottom:14px;color:#ecfdf5;">Pagamento único • Acesso imediato</div>
-        <!-- TROQUE O HREF PELO SEU LINK OFICIAL DE CHECKOUT DA EDUZZ -->
+        <!-- Link oficial de checkout Eduzz: Kit Lucro de Bolso Pro 2027 -->
         <a href="https://chk.eduzz.com/E05NPDRD9X" class="btn btn-primary btn-block" id="eduzz-cta" target="_blank" rel="noopener">Quero a Planilha Pro 2027</a>
         <div class="cta-note">Compra segura via Eduzz • Garantia de 7 dias</div>
       </div>
@@ -712,7 +823,7 @@ footer.site-footer {
           </tbody>
         </table>
       </div>
-      <p style="font-size:0.88rem;color:var(--text-muted);"><strong>Atenção à armadilha de preço:</strong> Ao passar de <strong>R$ 79,99</strong> para <strong>R$ 80,00</strong>, a taxa fixa salta de R$ 4,50 para R$ 16,00. Para receber o mesmo valor líquido de um item de R$ 79,99, você precisa precificá-lo em pelo menos <strong>R$ 87,78</strong>.</p>
+      <p style="font-size:0.88rem;color:var(--text-muted);"><strong>Atenção à armadilha de preço:</strong> Ao passar de <strong>R$ 79,99</strong> para <strong>R$ 80,00</strong>, a taxa fixa salta de R$ 4,50 para R$ 16,00. Para receber o mesmo valor líquido de um item de R$ 79,99, você precisa precificá-lo em pelo menos <strong>R$ 87,79</strong>.</p>
 
       <h3>2. TikTok Shop Brasil (vigente desde 15/07/2026)</h3>
       <div class="table-wrap">
@@ -769,6 +880,9 @@ footer.site-footer {
         <span>© 2026–2027 lucrodebolso.com.br • Resultados são estimativas educativas. Confirme sempre as taxas no painel da sua plataforma.</span>
       </div>
       <div class="footer-links">
+        <a href="calculadora-shopee.html">Calc. Shopee</a>
+        <a href="calculadora-mercado-livre.html">Calc. Mercado Livre</a>
+        <a href="calculadora-tiktok-shop.html">Calc. TikTok Shop</a>
         <a href="sobre.html">Sobre</a>
         <a href="privacidade.html">Privacidade</a>
         <a href="termos.html">Termos de Uso</a>
@@ -804,12 +918,12 @@ footer.site-footer {
       const comm = price * commRate;
       const extra = opts.cpfExtra ? 3.00 : 0;
       let warn = '';
-      if (price >= 80 && price < 87.78) {
-        warn = '⚠️ <strong>Armadilha de faixa Shopee!</strong> Vendendo a ' + fmt(price) + ' você recebe MENOS líquido do que vendendo a R$ 79,99 (taxa fixa saltou de R$ 4,50 para R$ 16,00). Ajuste para R$ 79,90 ou acima de R$ 87,78.';
-      } else if (price >= 100 && price < 104.66) {
-        warn = '⚠️ <strong>Atenção de faixa Shopee:</strong> Acima de R$ 100 a taxa fixa sobe de R$ 16 para R$ 20. Avalie ficar em R$ 99,90 ou subir acima de R$ 104,70.';
-      } else if (price >= 200 && price < 206.98) {
-        warn = '⚠️ <strong>Atenção de faixa Shopee:</strong> Acima de R$ 200 a taxa fixa sobe de R$ 20 para R$ 26. Avalie R$ 199,90 ou acima de R$ 207,00.';
+      if (price >= 80 && price < 87.79) {
+        warn = '⚠️ <strong>Armadilha de faixa Shopee!</strong> Vendendo a ' + fmt(price) + ' você recebe MENOS líquido do que vendendo a R$ 79,99 (taxa fixa saltou de R$ 4,50 para R$ 16,00). Ajuste para R$ 79,90 ou acima de R$ 87,79.';
+      } else if (price >= 100 && price < 104.65) {
+        warn = '⚠️ <strong>Atenção de faixa Shopee:</strong> Acima de R$ 100 a taxa fixa sobe de R$ 16 para R$ 20. Avalie ficar em R$ 99,90 ou subir acima de R$ 104,65.';
+      } else if (price >= 200 && price < 206.97) {
+        warn = '⚠️ <strong>Atenção de faixa Shopee:</strong> Acima de R$ 200 a taxa fixa sobe de R$ 20 para R$ 26. Avalie R$ 199,90 ou acima de R$ 206,97.';
       }
       return { comm, fixed, extra, total: comm + fixed + extra, label, warn };
     }
@@ -826,7 +940,7 @@ footer.site-footer {
         else if (price < 79) ship = 7.75;
         else ship = 0;
       } else {
-        if (price < 19) ship = 5.65;
+        if (price < 19) ship = Math.min(5.65, price * 0.5);
         else if (price < 49) ship = 6.85;
         else if (price < 79) ship = 8.15;
         else if (price < 100) ship = 12.95;

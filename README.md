@@ -1,16 +1,17 @@
-# Lucro de Bolso (lucrodebolso.com.br)
+# Lucro de Bolso (lucrodebolso.com.br) — v4 (3 Páginas SEO)
 
-Arquivos prontos para publicação gratuita no **GitHub Pages** com domínio próprio.
+Arquivos prontos para publicação no **GitHub Pages** (`lucrodebolso-star/lucrodebolso`).
 
-## Antes de publicar (2 trocas rápidas)
-1. Em `contato.html`, troque `SEU_EMAIL_DO_PROJETO@gmail.com` pelo Gmail do projeto.
-2. Em `index.html`, assim que aprovar o produto na Eduzz, troque `https://chk.eduzz.com/SEU_LINK_AQUI` pelo link de checkout real.
+## Novidades desta versão (v4 — Item 3b)
+- `calculadora-shopee.html`: Calculadora dedicada Shopee (tabela out/2026, taxa fixa R$ 4,50, cupom da loja, kits 1x/2x/3x, subsídio Pix, alerta de faixa R$ 80+ e ROAS mínimo).
+- `calculadora-mercado-livre.html`: Calculadora dedicada Mercado Livre (Clássico vs Premium lado a lado, tabela de frete por peso até 5 kg em vigor desde mar/2026, Envios Flex, calculadora de peso cubado e alerta de salto em R$ 79,00).
+- `calculadora-tiktok-shop.html`: Calculadora dedicada TikTok Shop (regras pós-jul/2026, desconto da loja com alerta de faixa R$ 50, SFP 6% c/ teto R$ 50, comissão de afiliado, simulador pós-isenção 60 dias e kits).
+- `index.html`: Menu, cards de destaque, links contextuais nas opções e rodapé apontando para as 3 calculadoras + alinhamento exato de centavos Shopee (`R$ 87,79`, `R$ 104,65`, `R$ 206,97`) e teto `< R$ 19` no Mercado Livre.
+- `sitemap.xml`: Atualizado com as 3 novas URLs (prioridade `0.9`, data `2026-12-28`).
+- Rodapés de `sobre.html`, `contato.html`, `privacidade.html` e `termos.html` atualizados com links das 3 calculadoras.
 
-## DNS no Registro.br (Modo Avançado)
-- 4 registros **Tipo A** (nome em branco):
-  - `185.199.108.153`
-  - `185.199.109.153`
-  - `185.199.110.153`
-  - `185.199.111.153`
-- 1 registro **Tipo CNAME**:
-  - Nome: `www` -> Dados: `SEU-USUARIO.github.io`
+## Como publicar no GitHub Pages
+1. Acesse `https://github.com/lucrodebolso-star/lucrodebolso` → **Add file** → **Upload files**.
+2. Envie os arquivos novos/atualizados (ou todos do `lucrodebolso-site-v4.zip`, extraindo antes).
+3. Clique em **Commit changes** e aguarde ~1–2 minutos.
+4. No **Google Search Console**, vá em **Sitemaps** e reenvie `sitemap.xml` (e solicite indexação manual das 3 URLs novas).
