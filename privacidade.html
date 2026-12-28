@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Privacidade — Lucro de Bolso</title>
-  <meta name="description" content="Política de Privacidade e proteção de dados (LGPD) do site Lucro de Bolso.">
+  <meta name="description" content="Política de Privacidade, cookies, programas de afiliados e proteção de dados (LGPD) do site Lucro de Bolso.">
   <link rel="canonical" href="https://lucrodebolso.com.br/privacidade.html">
   <style>
 :root {
@@ -27,6 +27,7 @@
   --red-border: #fecaca;
   --blue: #2563eb;
   --blue-bg: #eff6ff;
+  --blue-border: #bfdbfe;
   --radius: 14px;
   --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
 }
@@ -81,9 +82,10 @@ header.topbar {
   font-size: 1rem;
   color: #fff;
 }
-.nav-links { display: flex; gap: 18px; font-size: 0.9rem; font-weight: 500; flex-wrap: wrap; }
+.nav-links { display: flex; gap: 16px; font-size: 0.9rem; font-weight: 500; flex-wrap: wrap; }
 .nav-links a { color: #cbd5e1; }
-.nav-links a:hover { color: #fff; text-decoration: none; }
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: #fff; text-decoration: none; }
+.nav-links a[aria-current="page"] { font-weight: 700; }
 .hero {
   background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
   color: #fff;
@@ -103,14 +105,14 @@ header.topbar {
 }
 .hero h1 {
   margin: 0 auto 12px;
-  max-width: 780px;
-  font-size: clamp(1.65rem, 3.6vw, 2.55rem);
+  max-width: 820px;
+  font-size: clamp(1.65rem, 3.6vw, 2.45rem);
   line-height: 1.18;
   letter-spacing: -0.025em;
 }
 .hero p {
   margin: 0 auto;
-  max-width: 660px;
+  max-width: 680px;
   color: #cbd5e1;
   font-size: 1.02rem;
 }
@@ -120,143 +122,101 @@ header.topbar {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   margin-top: -32px;
-  padding: 20px;
+  padding: 22px;
   position: relative;
   z-index: 10;
 }
-@media (min-width: 768px) { .main-card { padding: 28px; } }
-.tabs {
-  display: flex;
-  gap: 8px;
-  border-bottom: 2px solid var(--border);
-  padding-bottom: 12px;
-  margin-bottom: 22px;
-  overflow-x: auto;
-}
-.tab-btn {
-  border: 1px solid var(--border);
-  background: var(--surface-alt);
-  color: var(--text-muted);
-  padding: 10px 16px;
+@media (min-width: 768px) { .main-card { padding: 30px; } }
+.disclosure-bar {
+  background: var(--blue-bg);
+  border: 1px solid var(--blue-border);
+  color: #1e3a8a;
   border-radius: 10px;
-  font-weight: 700;
-  font-size: 0.9rem;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.15s ease;
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  line-height: 1.48;
+  margin-bottom: 24px;
 }
-.tab-btn:hover { background: #e2e8f0; color: var(--text); }
-.tab-btn.active {
-  background: var(--primary);
-  color: #fff;
-  border-color: var(--primary);
+.disclosure-bar strong { color: #1e40af; }
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
 }
-.tab-panel { display: none; }
-.tab-panel.active { display: block; }
-.grid-2 { display: grid; grid-template-columns: 1fr; gap: 22px; }
-@media (min-width: 860px) { .grid-2 { grid-template-columns: 1.08fr 0.92fr; } }
-.grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
-@media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
-.form-section {
-  background: var(--surface-alt);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 18px;
-}
-.form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
-@media (min-width: 520px) { .form-grid.cols-2 { grid-template-columns: 1fr 1fr; } }
-.field label {
-  display: block;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: var(--text);
-  margin-bottom: 5px;
-}
-.field small {
-  display: block;
-  font-size: 0.74rem;
-  color: var(--text-muted);
-  margin-top: 3px;
-}
-.field input, .field select {
-  width: 100%;
-  padding: 10px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 9px;
-  font-size: 0.96rem;
+@media (min-width: 760px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+.product-card {
   background: #fff;
-  color: var(--text);
-  outline: none;
-  transition: border-color 0.15s;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
-.field input:focus, .field select:focus {
-  border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+.product-card:hover {
+  border-color: #94a3b8;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
 }
-.checkbox-row {
+.product-top {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 0.86rem;
-  font-weight: 600;
-  color: var(--text);
-  padding: 6px 0;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
 }
-.checkbox-row input { width: 17px; height: 17px; accent-color: var(--primary); cursor: pointer; }
-.mp-options { margin-top: 12px; padding-top: 12px; border-top: 1px dashed #cbd5e1; }
-.hidden { display: none !important; }
-.result-box {
-  background: #fff;
-  border: 2px solid var(--border);
+.product-icon {
+  width: 46px;
+  height: 46px;
   border-radius: 12px;
-  padding: 20px;
-}
-.result-hero {
   background: var(--primary-light);
   border: 1px solid #a7f3d0;
-  border-radius: 12px;
-  padding: 16px;
-  text-align: center;
-  margin-bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  flex-shrink: 0;
 }
-.result-hero.loss { background: var(--red-bg); border-color: var(--red-border); }
-.result-hero.warn { background: var(--amber-bg); border-color: var(--amber-border); }
-.result-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; color: var(--text-muted); }
-.result-value { font-size: 2.05rem; font-weight: 900; color: var(--primary-dark); line-height: 1.15; margin: 4px 0; }
-.result-hero.loss .result-value { color: var(--red); }
-.result-hero.warn .result-value { color: var(--amber); }
-.result-sub { font-size: 0.9rem; font-weight: 600; color: var(--text); }
-.breakdown { list-style: none; padding: 0; margin: 0; }
-.breakdown li {
-  display: flex;
-  justify-content: space-between;
-  padding: 8px 0;
-  border-bottom: 1px solid #f1f5f9;
-  font-size: 0.9rem;
-  gap: 8px;
-}
-.breakdown li.total {
-  border-top: 2px solid var(--border);
-  border-bottom: none;
+.cat-tag {
+  display: inline-block;
+  font-size: 0.72rem;
   font-weight: 800;
-  font-size: 0.98rem;
-  padding-top: 10px;
-  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border: 1px solid #a7f3d0;
+  padding: 4px 10px;
+  border-radius: 999px;
 }
-.neg { color: var(--red); font-weight: 600; }
-.pos { color: var(--primary-dark); font-weight: 700; }
-.alert-box {
-  margin-top: 14px;
-  padding: 12px 14px;
-  border-radius: 10px;
-  font-size: 0.86rem;
-  line-height: 1.45;
-  border: 1px solid var(--amber-border);
+.product-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  color: var(--navy);
+}
+.product-desc {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+.product-tip {
   background: var(--amber-bg);
+  border: 1px solid var(--amber-border);
   color: #78350f;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  line-height: 1.45;
 }
-.alert-box.info { border-color: #bfdbfe; background: var(--blue-bg); color: #1e3a8a; }
-.alert-box.ok { border-color: #a7f3d0; background: var(--primary-light); color: #065f46; }
+.product-tip.ok {
+  background: var(--surface-alt);
+  border-color: var(--border);
+  color: var(--text);
+}
 .btn {
   display: inline-flex;
   align-items: center;
@@ -272,34 +232,41 @@ header.topbar {
 }
 .btn-primary { background: var(--primary); color: #fff; }
 .btn-primary:hover { background: var(--primary-dark); text-decoration: none; }
+.btn-amazon { background: var(--navy); color: #fff; }
+.btn-amazon:hover { background: var(--navy-soft); text-decoration: none; }
 .btn-outline { background: #fff; color: var(--text); border: 1px solid #cbd5e1; }
 .btn-outline:hover { background: var(--surface-alt); text-decoration: none; }
 .btn-block { width: 100%; }
-.cmp-card {
+.price-note {
+  display: block;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+.calc-links-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+@media (min-width: 720px) { .calc-links-grid { grid-template-columns: repeat(3, 1fr); } }
+.calc-mini-card {
+  display: block;
+  background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 18px;
-  background: #fff;
-  position: relative;
+  padding: 14px 16px;
+  color: var(--text);
+  transition: border-color 0.15s ease, background 0.15s ease;
 }
-.cmp-card.winner {
-  border: 2px solid var(--primary);
-  background: #f0fdf4;
+.calc-mini-card:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  text-decoration: none;
 }
-.winner-badge {
-  position: absolute;
-  top: -11px;
-  right: 14px;
-  background: var(--primary);
-  color: #fff;
-  font-size: 0.72rem;
-  font-weight: 800;
-  padding: 3px 10px;
-  border-radius: 999px;
-  text-transform: uppercase;
-}
-.cmp-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
-.cmp-profit { font-size: 1.6rem; font-weight: 900; margin: 6px 0; }
+.calc-mini-card strong { display: block; font-size: 0.95rem; color: var(--navy); margin-bottom: 3px; }
+.calc-mini-card span { font-size: 0.82rem; color: var(--text-muted); }
 .cta-banner {
   margin: 34px 0;
   background: linear-gradient(135deg, #0f172a 0%, #064e3b 100%);
@@ -331,32 +298,20 @@ section.content-block {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 28px;
+  margin-top: 24px;
   margin-bottom: 24px;
 }
-section.content-block h2 { margin-top: 0; font-size: 1.4rem; letter-spacing: -0.02em; }
-section.content-block h3 { margin-bottom: 6px; font-size: 1.08rem; }
-.table-wrap { overflow-x: auto; margin: 14px 0; }
-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 520px; }
-th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; }
-th { background: var(--navy); color: #fff; font-weight: 700; }
-tbody tr:nth-child(even) { background: var(--surface-alt); }
+section.content-block h2 { margin-top: 0; font-size: 1.38rem; letter-spacing: -0.02em; }
+section.content-block h3 { margin-bottom: 6px; font-size: 1.04rem; }
+.tips-list { padding-left: 20px; margin: 12px 0 0; }
+.tips-list li { margin-bottom: 8px; font-size: 0.93rem; color: var(--text-muted); }
+.tips-list li strong { color: var(--text); }
 .faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
 .faq-item:last-child { border-bottom: none; }
-.faq-item summary { font-weight: 700; cursor: pointer; font-size: 0.98rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
-.faq-item summary::after { content: "+"; font-size: 1.25rem; color: var(--primary); font-weight: 800; }
+.faq-item summary { font-weight: 700; cursor: pointer; font-size: 0.98rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.faq-item summary::after { content: "+"; font-size: 1.25rem; color: var(--primary); font-weight: 800; flex-shrink: 0; }
 .faq-item[open] summary::after { content: "−"; }
 .faq-item p { color: var(--text-muted); font-size: 0.92rem; margin: 8px 0 0; }
-footer.site-footer {
-  background: var(--navy);
-  color: #cbd5e1;
-  padding: 30px 0;
-  margin-top: 40px;
-  font-size: 0.86rem;
-}
-.footer-grid { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
-.footer-links a { color: #cbd5e1; }
-.footer-links a:hover { color: #fff; }
 .page-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -368,16 +323,39 @@ footer.site-footer {
 }
 .page-card h1 { margin-top: 0; font-size: 1.8rem; }
 .page-card h2 { font-size: 1.2rem; margin-top: 24px; }
-</style>
+footer.site-footer {
+  background: var(--navy);
+  color: #cbd5e1;
+  padding: 30px 0;
+  margin-top: 40px;
+  font-size: 0.86rem;
+}
+.footer-grid { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+.footer-links { display: flex; gap: 14px 18px; flex-wrap: wrap; }
+.footer-links a { color: #cbd5e1; }
+.footer-links a:hover { color: #fff; }
+.footer-disclaimer {
+  width: 100%;
+  border-top: 1px solid rgba(203, 213, 225, 0.16);
+  padding-top: 14px;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+  </style>
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="/" class="brand"><span class="brand-badge">R$</span><span>Lucro de Bolso</span></a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Navegação principal">
         <a href="/">Calculadoras</a>
+        <a href="calculadora-shopee.html">Shopee</a>
+        <a href="calculadora-mercado-livre.html">Mercado Livre</a>
+        <a href="calculadora-tiktok-shop.html">TikTok Shop</a>
+        <a href="insumos-vendedores.html">Insumos</a>
         <a href="sobre.html">Sobre</a>
-        <a href="privacidade.html">Privacidade</a>
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
         <a href="termos.html">Termos</a>
         <a href="contato.html">Contato</a>
       </nav>
@@ -386,16 +364,26 @@ footer.site-footer {
   <main class="container">
     <div class="page-card">
       <h1>Política de Privacidade</h1>
-    <p><em>Última atualização: dezembro de 2026.</em></p>
-    <p>No <strong>Lucro de Bolso</strong> (lucrodebolso.com.br), respeitamos a privacidade dos visitantes e seguimos os princípios da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
-    <h2>1. Dados inseridos na calculadora</h2>
-    <p>Os valores digitados nas calculadoras (preço, custo, embalagem, impostos) são processados <strong>exclusivamente no navegador do usuário</strong>. Não enviamos, salvamos nem vendemos seus dados de precificação para servidores externos.</p>
-    <h2>2. Cookies e publicidade</h2>
-    <p>O site poderá utilizar cookies técnicos e serviços de terceiros, incluindo o <strong>Google Analytics</strong> (para estatísticas agregadas de acesso) e o <strong>Google AdSense</strong> (para exibição de anúncios relevantes). Parceiros de publicidade podem usar cookies para veicular anúncios com base em visitas anteriores. Você pode desativar anúncios personalizados nas Configurações de Anúncios do Google.</p>
-    <h2>3. Links externos e afiliados</h2>
-    <p>Nosso site contém links para plataformas externas (como checkout da Eduzz ou páginas oficiais). Ao clicar em um link externo, recomenda-se consultar a política de privacidade da respectiva plataforma.</p>
-    <h2>4. Contato</h2>
-    <p>Dúvidas sobre esta política podem ser enviadas para o e-mail informado na página de <a href="contato.html">Contato</a>.</p>
+      <p><em>Última atualização: 28 de dezembro de 2026.</em></p>
+      <p>No <strong>Lucro de Bolso</strong> (lucrodebolso.com.br), respeitamos a privacidade dos visitantes e seguimos os princípios da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+
+      <h2>1. Dados inseridos na calculadora</h2>
+      <p>Os valores digitados nas calculadoras (preço, custo, embalagem, impostos e simulações) são processados <strong>exclusivamente no navegador do usuário</strong>. Não enviamos, salvamos nem vendemos seus dados de precificação para servidores externos.</p>
+
+      <h2>2. Cookies e publicidade</h2>
+      <p>O site poderá utilizar cookies técnicos e serviços de terceiros, incluindo o <strong>Google Analytics</strong> (para estatísticas agregadas de acesso) e o <strong>Google AdSense</strong> (para exibição de anúncios relevantes). Parceiros de publicidade podem usar cookies para veicular anúncios com base em visitas anteriores. Você pode gerenciar ou desativar anúncios personalizados nas Configurações de Anúncios do Google.</p>
+
+      <h2>3. Links externos e programas de afiliados</h2>
+      <p>Nosso site contém links para plataformas externas e participa de programas de afiliados que ajudam a manter as ferramentas gratuitas, sem nenhum custo adicional para o visitante:</p>
+      <ul>
+        <li><strong>Programa de Associados da Amazon:</strong> Como Associado da Amazon, eu ganho com compras qualificadas. Ao clicar em um link da Amazon (ex.: <code>link.amazon</code>), a plataforma poderá usar cookies próprios para atribuição da venda e processamento do pedido.</li>
+        <li><strong>Outros parceiros:</strong> Também podemos incluir links para a <strong>Eduzz</strong> (checkout oficial da planilha digital), <strong>Shopee Afiliados</strong> ou páginas informativas oficiais.</li>
+      </ul>
+      <p>Ao clicar em um link externo, recomendamos consultar a política de privacidade e os termos da respectiva plataforma antes de informar dados pessoais ou de pagamento.</p>
+
+      <h2>4. Contato</h2>
+      <p>Dúvidas sobre esta política ou solicitações relacionadas à LGPD podem ser enviadas para o e-mail informado na página de <a href="contato.html">Contato</a>.</p>
+
       <p style="margin-top:28px;"><a href="/" class="btn btn-outline">← Voltar para a Calculadora</a></p>
     </div>
   </main>
@@ -403,13 +391,18 @@ footer.site-footer {
     <div class="container footer-grid">
       <div>© 2026–2027 lucrodebolso.com.br • Lucro de Bolso</div>
       <div class="footer-links">
-        <a href="calculadora-shopee.html">Calc. Shopee</a>
-        <a href="calculadora-mercado-livre.html">Calc. Mercado Livre</a>
-        <a href="calculadora-tiktok-shop.html">Calc. TikTok Shop</a>
+        <a href="/">Calculadoras</a>
+        <a href="calculadora-shopee.html">Shopee</a>
+        <a href="calculadora-mercado-livre.html">Mercado Livre</a>
+        <a href="calculadora-tiktok-shop.html">TikTok Shop</a>
+        <a href="insumos-vendedores.html">Insumos</a>
         <a href="sobre.html">Sobre</a>
         <a href="privacidade.html">Privacidade</a>
         <a href="termos.html">Termos</a>
         <a href="contato.html">Contato</a>
+      </div>
+      <div class="footer-disclaimer">
+        Como Associado da Amazon, eu ganho com compras qualificadas. Preços, disponibilidade e especificações técnicas podem mudar na Amazon sem aviso prévio — confira sempre na página do produto antes de finalizar a compra.
       </div>
     </div>
   </footer>
